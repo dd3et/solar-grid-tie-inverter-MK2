@@ -1,3 +1,5 @@
+2026 Version IV ist fertig. Ich habe das Projekt überarbeitet und den aktuellen Sketch sowie die Schaltpläne 
+der einzelnen Module hinzugefügt.
 # solar-grid-tie-inverter-MK2
 Solarwechselrichter für ein Modul wie JKM335M
 Dieser Wechseltichter hat eine thermische Nachführung der mpp-Spannung des Solarmoduls.
