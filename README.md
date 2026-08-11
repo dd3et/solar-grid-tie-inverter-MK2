@@ -1,3 +1,5 @@
+<img width="1613" height="840" alt="IMAG2392" src="https://github.com/user-attachments/assets/225b7838-a262-4c96-9ee5-336ccbca6c3a" />
+
 Update August 2026 Version IV ist fertig. Ich habe das Projekt überarbeitet und den aktuellen Sketch sowie die Schaltpläne 
 der einzelnen Module hinzugefügt.
 # solar-grid-tie-inverter-MK2
